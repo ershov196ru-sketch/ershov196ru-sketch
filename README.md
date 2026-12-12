@@ -15,6 +15,8 @@
 | [Госзакупки в SQL](https://github.com/ershov196ru-sketch/public-procurement-sql) | OCDS, SQLite, CTE, оконные функции, концентрация поставщиков | **43,8%** годовой стоимости объясняет одна рамочная запись |
 | [Дашборд продаж и прибыли](https://github.com/ershov196ru-sketch/business-kpi-dashboard) | Сверка KPI, взвешенные коэффициенты, фильтры Plotly | Enterprise убыточен при **$15,56 млн** продаж за 2014 год |
 
+[Открыть интерактивный дашборд](https://ershov196ru-sketch.github.io/business-kpi-dashboard/dashboard.html).
+
 ## Инструменты
 
 | Область | Стек |
@@ -26,7 +28,7 @@
 
 ## Подготовка к собеседованию
 
-[Разбор проектов и вопросы для самопроверки](INTERVIEW_GUIDE.md).
+[Разбор проектов и вопросы для самопроверки](INTERVIEW_GUIDE.md) · [Скачать PDF](Alexey_Ershov_Interview_Guide.pdf).
 
 ---
 
